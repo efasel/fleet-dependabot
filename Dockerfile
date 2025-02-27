@@ -1,1 +1,1 @@
-FROM fleetdm/fleet:v4.64.0
+FROM fleetdm/fleet:v4.64.1
